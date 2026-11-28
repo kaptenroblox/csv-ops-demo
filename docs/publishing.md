@@ -2,20 +2,21 @@
 
 Repository: https://github.com/kaptenroblox/csv-ops-demo
 
-Read access confirmed on 28 November 2026 (WIB): public repository, initially empty with default branch `main`. Account metadata reports push access, but the integration's attempted README creation was denied with HTTP 403, `Resource not accessible by integration`. Account rights do not establish the integration's effective write permissions.
+Published on 28 November 2026 (WIB). The complete package contains 23 files: Python code, regression tests, synthetic input and example outputs, MIT license, a pilot request form, CI workflow, market evidence, and sales documents.
 
-## Upload blocked
+## Verification
 
-The reviewed package is ready: Python code, tests, synthetic input and example outputs, MIT license, pilot request form, CI workflow, market evidence, and sales documents. No files have been committed remotely by this task. GitHub Actions verification is pending the upload. See https://github.com/kaptenroblox/csv-ops-demo/actions for repository runs.
+- All 23 uploaded paths were checked against the reviewed local package. No missing or extra files were found; source contents matched the local files before the subsequent documented CI runtime update.
+- First GitHub Actions run: [46093843950](https://github.com/kaptenroblox/csv-ops-demo/actions/runs/46093843950), commit `9421856ecdc54913b294718fd64e5cbfe7a8a31e`: **success** for Python 3.11, 3.12, 3.13 and 3.14. Each job ran the regression tests and the sample CLI workflow.
+- The workflow is updated from checkout v4/setup-python v5 to checkout v6/setup-python v6 to use Node 24. Inspect [the latest run](https://github.com/kaptenroblox/csv-ops-demo/actions/workflows/test.yml) for the current published revision; the first run is evidence for its exact commit only.
+- The live pilot request form was opened and verified to show the expected required questions, US$250 price hypothesis and synthetic-data warning. No test issue was submitted.
 
-An authenticated Chrome session exposes GitHub's upload interface, but file selection was blocked by the ChatGPT extension's file access setting. The upload tool requires the user to enable `Allow access to file URLs` in the extension's Details page before it can attach the reviewed local files. This setting has not been changed by the assistant. The browser upload page is prepared for continuation.
-
-Upload documentation: https://developers.openai.com/codex/app/chrome-extension#upload-files
-
-Only synthetic sample records are intended for publication. No client data, local private runs, credentials, Git metadata, or chat history are included. GitHub Pages is not used as commercial SaaS hosting.
+Only synthetic sample records are published. No client data, private local runs, credentials, Git metadata, or chat history are included. GitHub Pages is not used as commercial SaaS hosting.
 
 ## Pilot offer
 
-The request form is https://github.com/kaptenroblox/csv-ops-demo/issues/new?template=pilot-request.yml and becomes available with the uploaded issue template. See [offer](offer.md) and [sales kit](sales-kit.md). The US$250 pilot is a proposed service price for one agreed schema and workflow. There is no checkout, automatic subscription, verified buyer, or accepted payment.
+[Request a CSV Ops pilot](https://github.com/kaptenroblox/csv-ops-demo/issues/new?template=pilot-request.yml). See [offer](offer.md), [sales kit](sales-kit.md), and [acceptance criteria](acceptance.md).
 
-New third-party spending remains Rp0 against the owner's Rp2,000,000 cap. Publishing the offer is not evidence of market demand. Outreach to third parties has not been performed.
+The proposed US$250 pilot covers one agreed CSV schema and local workflow, configured validation, quality reports, documentation, and one correction round against agreed acceptance criteria. The MIT demo is free; the service fee covers agreed implementation work. Scope, timing, payment, and data handling must be agreed before paid work begins. Additional formats, integrations, hosting, and ongoing maintenance are quoted separately.
+
+There is no checkout, automatic subscription, verified buyer, or accepted payment. New third-party spending remains **Rp0** against the owner's **Rp2,000,000** cap. Publishing an offer is not evidence of willingness to pay. No outreach to third parties has been performed.
