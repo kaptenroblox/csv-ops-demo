@@ -29,6 +29,8 @@ Buka issue bertipe permintaan pilot di repositori dengan informasi berikut:
 
 **Jangan unggah data pelanggan, pesanan nyata, kredensial, atau berkas rahasia ke issue publik.** Tidak perlu mengirim data asli untuk penilaian awal. Saluran transfer privat, kewenangan penggunaan data, retensi, dan tanggung jawab para pihak harus disepakati sebelum menerima data nyata. Permintaan issue belum menjadi kontrak atau komitmen pengerjaan.
 
+Untuk pembeli langsung, lihat [alur invoice dan pembayaran](payment-flow.md). Invoice jasa hanya dibuat setelah pembeli menyetujui lingkup dan jumlah akhir, serta akun penerima sah siap digunakan. Pembeli yang ditemukan melalui marketplace tetap memakai kontrak, komunikasi dan pembayaran platform asal. Tidak ada checkout aktif atau tagihan yang dikirim hanya karena seseorang mengisi formulir.
+
 ## Anggaran pengembangan pemilik
 
 Anggaran maksimum yang diberikan pemilik proyek: **Rp2.000.000**. Pengeluaran tercatat untuk persiapan demo dan dokumen ini: **Rp0**. Ini batas anggaran, bukan izin menghabiskan seluruhnya dan bukan biaya yang sudah terjadi.
