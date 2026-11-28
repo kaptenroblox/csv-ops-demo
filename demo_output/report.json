@@ -1,0 +1,30 @@
+{
+  "version": "0.1.0",
+  "input_file": "orders.csv",
+  "schema_file": "schema.json",
+  "input_sha256": "a0e9f9cfa5aa7e8de9c71421ebc6f8aa0070071698f36c9059475e1817d692f4",
+  "schema_sha256": "1d445f6168645f145073d85838e7aadbbf628ec8d116682c2e041bee73952d5c",
+  "delimiter": ",",
+  "input_rows": 13,
+  "accepted_rows": 6,
+  "rejected_rows": 7,
+  "trimmed_cells": 3,
+  "formula_protected_cells": 1,
+  "reasons": {
+    "amount:below_min": 1,
+    "amount:required": 1,
+    "duplicate_key": 2,
+    "order_date:invalid_date": 1,
+    "order_id:required": 1,
+    "quantity:below_min": 1
+  },
+  "source_row_policy": "Physical source line at end of CSV record; header is line 1.",
+  "duplicate_policy": "Quarantine every record sharing a nonempty composite key, after configured trimming.",
+  "formula_policy": "Prefix formula-like text with apostrophe in all CSV exports, including headers; preserve strict numeric values.",
+  "outputs": [
+    "cleaned.csv",
+    "rejected.csv",
+    "report.json",
+    "report.html"
+  ]
+}

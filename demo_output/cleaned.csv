@@ -1,0 +1,7 @@
+﻿order_id,line_id,order_date,customer,amount,quantity,note
+ORD-001,1,2026-11-01,Sample Shop A,125.50,2,paid
+ORD-001,2,2026-11-01,Sample Shop A,40.00,1,valid second line item
+ORD-002,1,2026-11-02,Sample Shop B,80.00,1,paid
+ORD-007,1,2026-11-07,Sample Shop F,25.00,1,'=1+1
+ORD-010,1,2026-11-10,Sample Shop I,60.00,3,complete
+ORD-012,1,2026-11-12,Sample Shop K,90.00,1,complete

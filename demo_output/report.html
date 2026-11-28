@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CSV Ops — Quality report</title><style>
+body{font:16px/1.6 system-ui,sans-serif;color:#152b3e;background:#f2f6f8;margin:0}main{max-width:960px;margin:auto;padding:40px 24px}
+.badge{color:#08786b;font-weight:700}h1{font-size:36px;line-height:1.2}.cards{display:flex;gap:16px;flex-wrap:wrap}.card{background:white;border:1px solid #dce6ec;border-radius:12px;padding:20px;flex:1;min-width:150px}.card b{display:block;font-size:34px}
+table{width:100%;border-collapse:collapse;background:white}th,td{text-align:left;border-bottom:1px solid #dce6ec;padding:12px}code{overflow-wrap:anywhere}a{color:#006c61}.note{padding:16px;background:#e2efed;border-radius:10px}footer{color:#526773;margin-top:32px}
+</style><main><div class="badge">CSV OPS / LOCAL PROCESSING</div><h1>Operational quality report</h1>
+<p>Source: <code>orders.csv</code> · Schema: <code>schema.json</code></p>
+<div class="cards"><div class="card">Input records<b>13</b></div><div class="card">Accepted<b>6</b></div><div class="card">Quarantined<b>7</b></div></div>
+<h2>Exceptions to review</h2><p>One record can have multiple reasons. No missing values were guessed.</p>
+<table><thead><tr><th>Rule</th><th>Records affected</th></tr></thead><tbody><tr><td>amount:below_min</td><td>1</td></tr><tr><td>amount:required</td><td>1</td></tr><tr><td>duplicate_key</td><td>2</td></tr><tr><td>order_date:invalid_date</td><td>1</td></tr><tr><td>order_id:required</td><td>1</td></tr><tr><td>quantity:below_min</td><td>1</td></tr></tbody></table>
+<h2>Export controls</h2><div class="note">All records with duplicate nonempty keys are quarantined, including the first occurrence. Trimming occurs only where the schema enables it. Formula-like text receives a leading apostrophe in CSV exports; strict numeric negatives remain numeric.</div>
+<p>Trimmed cells: <b>3</b> · Formula-protected cells across CSV exports: <b>1</b></p>
+<p><a href="cleaned.csv">Accepted CSV</a> · <a href="rejected.csv">Quarantined CSV</a> · <a href="report.json">Machine-readable report</a></p>
+<footer>CSV Ops 0.1.0 · Source input remains unchanged. This is a validation report, not an accounting reconciliation or certification.</footer></main></html>

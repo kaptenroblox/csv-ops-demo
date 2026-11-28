@@ -1,0 +1,8 @@
+﻿order_id,line_id,order_date,customer,amount,quantity,note,__source_row,__reasons
+ORD-003,1,2026-11-03,Sample Shop C,100.00,1,duplicate first,5,duplicate_key
+ORD-003,1,2026-11-03,Sample Shop C,120.00,1,duplicate conflict,6,duplicate_key
+ORD-005,1,2026-11-05,Sample Shop D,,2,missing amount,7,amount:required
+ORD-006,1,2026-02-30,Sample Shop E,45.00,1,invalid date,8,order_date:invalid_date
+ORD-008,1,2026-11-08,Sample Shop G,-10.00,1,negative amount,10,amount:below_min
+ORD-009,1,2026-11-09,Sample Shop H,35.00,0,invalid quantity,11,quantity:below_min
+,1,2026-11-11,Sample Shop J,75.00,1,missing key,13,order_id:required
