@@ -1,0 +1,37 @@
+name: Request a CSV operations pilot
+description: Describe one workflow using synthetic examples only. No customer files.
+title: '[Pilot request] '
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Public issue: use synthetic examples only. Do not upload customer records, real orders, email addresses, credentials, or confidential files. The free MIT demo and paid implementation are separate. The US$250 pilot is a price hypothesis; scope, delivery, payment and data handling must be agreed before paid work starts. An issue is not an order.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Operational problem and expected outcome
+      description: What repeats, how often, and what goes wrong?
+    validations:
+      required: true
+  - type: textarea
+    id: schema
+    attributes:
+      label: Synthetic input and rules
+      description: Column names, 2-3 invented records, row meaning, duplicate key, number/date formats, approximate volume. No real datasets.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: What would count as success?
+      description: Describe the output and checks you need. State whether local Python is available.
+    validations:
+      required: true
+  - type: checkboxes
+    id: data_safety
+    attributes:
+      label: Data safety
+      options:
+        - label: This request contains synthetic examples only and no confidential or personal data.
+          required: true
