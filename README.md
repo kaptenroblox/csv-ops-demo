@@ -80,6 +80,8 @@ See the [full offer in Indonesian and English](docs/offer.md). Additional schema
 
 Repository owners can use the [sales kit](docs/sales-kit.md) for a concise pilot description, discovery questions, and qualification checklist.
 
+For an appropriate direct inquiry, see the [payment and invoice flow](docs/payment-flow.md). Marketplace-sourced buyers stay within their platform's communication and payment rules. The [first-buyer plan](docs/first-buyer-plan.md) explains the permitted acquisition channels. No public payment link or checkout is active.
+
 ## Untuk pengguna Indonesia
 
 CSV Ops memeriksa kualitas ekspor CSV secara lokal, memisahkan baris yang lolos dan yang perlu ditinjau, lalu membuat laporan operasional. Demo memakai data sintetis. Kolom kosong tidak ditebak dan baris duplikat dikarantina, bukan otomatis dihapus. Lihat [penawaran pilot](docs/offer.md), [validasi pasar](docs/market-validation.md), dan [privasi](docs/privacy.md).
