@@ -1,0 +1,12 @@
+{
+  "fields": {
+    "order_id": {"type": "string", "required": true, "trim": true},
+    "line_id": {"type": "string", "required": true, "trim": true},
+    "order_date": {"type": "date", "required": true, "trim": true},
+    "customer": {"type": "string", "required": true, "trim": true},
+    "amount": {"type": "decimal", "required": true, "trim": true, "min": "0"},
+    "quantity": {"type": "integer", "required": true, "trim": true, "min": "1"},
+    "note": {"type": "string", "trim": true}
+  },
+  "unique_key": ["order_id", "line_id"]
+}

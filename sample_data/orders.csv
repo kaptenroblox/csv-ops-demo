@@ -1,0 +1,14 @@
+order_id,line_id,order_date,customer,amount,quantity,note
+ ORD-001 ,1,2026-11-01, Sample Shop A ,125.50,2, paid 
+ORD-001,2,2026-11-01,Sample Shop A,40.00,1,valid second line item
+ORD-002,1,2026-11-02,Sample Shop B,80.00,1,paid
+ORD-003,1,2026-11-03,Sample Shop C,100.00,1,duplicate first
+ORD-003,1,2026-11-03,Sample Shop C,120.00,1,duplicate conflict
+ORD-005,1,2026-11-05,Sample Shop D,,2,missing amount
+ORD-006,1,2026-02-30,Sample Shop E,45.00,1,invalid date
+ORD-007,1,2026-11-07,Sample Shop F,25.00,1,=1+1
+ORD-008,1,2026-11-08,Sample Shop G,-10.00,1,negative amount
+ORD-009,1,2026-11-09,Sample Shop H,35.00,0,invalid quantity
+ORD-010,1,2026-11-10,Sample Shop I,60.00,3,complete
+,1,2026-11-11,Sample Shop J,75.00,1,missing key
+ORD-012,1,2026-11-12,Sample Shop K,90.00,1,complete
